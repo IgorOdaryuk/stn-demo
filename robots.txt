@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://igorodaryuk.github.io/stn-demo/sitemap.xml
